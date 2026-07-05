@@ -5,7 +5,7 @@ I'm an Honors Applied Computer Science student at George Mason University with a
 My current projects combine AWS (S3, Lambda, Glue, Athena) with Power BI to deliver end‑to‑end analytics solutions for real‑world stakeholders.
 
 ## 🔧 Featured projects
-- [Serverless-ETL-Pipeline-IEP-StudentData](https://github.com/imk24/Serverless-ETL-Pipeline-IEP-StudentData) — S3 → Lambda → Glue → Athena → Power BI
+- [Serverless-ETL-Pipeline-StudentData](https://github.com/imk24/Serverless-ETL-Pipeline-StudentData) — S3 → Lambda → Glue → Athena → Power BI
 - [Global Housing Affordability Dashboard](https://github.com/imk24/Global-Housing-Affordibility-Dashboard-1975---2025-) — Power BI
 
 
